@@ -25,16 +25,12 @@ You can also double-click `index.html`. No installation or build step is needed.
 ## Folder structure
 
 ```text
-vk-library/
+
 ├── index.html      Page structure
 ├── style.css       Design and responsive layout
 ├── script.js       Book data and features
 ├── README.md
-└── assets/
-    ├── covers/     Book cover images (SVG)
-    ├── fonts/      Literata and Figtree, with licences
-    └── favicon.svg Logo
-```
+
 
 ## Add a book
 
