@@ -1,0 +1,70 @@
+# VK Online Book Library
+
+An online book library built with HTML, CSS and vanilla JavaScript.
+
+**Designed & Developed by VK**
+
+## Features
+
+- Home page with search, featured books, categories and recently added books
+- Collection of 18 books with cover images
+- Search by title or author, filter by category, and sort the results
+- Book details with description and publication information
+- Favorites and reading list, saved in the browser with LocalStorage
+- Layouts for desktop, tablet and mobile
+
+## Run in VS Code
+
+1. Extract the zip file.
+2. Open VS Code and choose **File > Open Folder**, then select `vk-library`.
+3. Install the **Live Server** extension by Ritwick Dey.
+4. Right-click `index.html` and choose **Open with Live Server**.
+
+You can also double-click `index.html`. No installation or build step is needed.
+
+## Folder structure
+
+```text
+vk-library/
+├── index.html      Page structure
+├── style.css       Design and responsive layout
+├── script.js       Book data and features
+├── README.md
+└── assets/
+    ├── covers/     Book cover images (SVG)
+    ├── fonts/      Literata and Figtree, with licences
+    └── favicon.svg Logo
+```
+
+## Add a book
+
+1. Add an entry to the `BOOKS` list at the top of `script.js`:
+
+```js
+{
+  id: 'my-book', title: 'My Book', author: 'Author Name',
+  category: 'Poetry', year: 2020, publisher: 'Publisher, City',
+  language: 'English', added: '2026-11-28',
+  summary: 'One short line about the book.',
+  description: 'A longer description for the details page.'
+}
+```
+
+2. Save its cover as `assets/covers/my-book.svg`. A 2:3 image, such as 400 x 600, fits best.
+
+The file name must match the `id`. The category must be one listed in `CATEGORIES`.
+
+To use a JPG or PNG cover, change the extension in `coverPath` in `script.js`.
+That setting applies to every book, so all covers need the same format.
+
+## If pictures do not show
+
+- Extract the whole zip before opening the project.
+- Keep the `assets` folder next to `index.html`.
+- Check that each cover's file name matches its book `id`, including lowercase letters.
+
+## Notes
+
+- Favorites and the reading list stay in one browser. Clearing site data removes them.
+- Book covers are original designs made for this project.
+- Dates added to the library are sample data. Verify publication details before public use.
